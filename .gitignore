@@ -1,0 +1,25 @@
+# Compiled executables
+battery_monitor
+debug_demo
+hello
+ohm
+sensor_analysis
+temperature
+temperature_analysis
+temperature_extremes
+
+# Object and library files
+*.o
+*.a
+*.so
+
+# Debug and temporary files
+*.out
+core
+core.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*~
